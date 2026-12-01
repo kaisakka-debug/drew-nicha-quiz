@@ -1,0 +1,66 @@
+:root {
+  --bg-top: #fff5f7;
+  --bg-mid: #fffaf3;
+  --bg-bottom: #f3f7ff;
+  --surface: #ffffff;
+  --surface-soft: #fff8fa;
+  --border: #f1dce2;
+  --border-strong: #e8c3ce;
+
+  --ink: #1e1926;
+  --ink-muted: #5d5368;
+  --ink-light: #877c94;
+
+  --rose: #ff4473;
+  --rose-dark: #e12659;
+  --rose-soft: #ffe8ef;
+  --coral: #ff7a59;
+
+  --ok: #059669;
+  --ok-bg: #ecfdf5;
+  --ok-border: #6ee7b7;
+
+  --warn: #d97706;
+  --warn-bg: #fffbeb;
+
+  --bad: #e11d48;
+  --bad-bg: #fff1f2;
+  --bad-border: #fda4af;
+
+  --shadow-card: 0 20px 50px -18px rgba(170, 56, 94, 0.16),
+    0 6px 18px -8px rgba(30, 25, 38, 0.08);
+  --shadow-btn: 0 10px 24px -8px rgba(255, 68, 115, 0.48);
+
+  --font-display: 'Kanit', 'Prompt', system-ui, sans-serif;
+  --font-body: 'Prompt', 'Kanit', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: radial-gradient(circle at 15% 10%, #ffe6ee 0%, transparent 40%),
+    radial-gradient(circle at 85% 20%, #fff0d9 0%, transparent 38%),
+    linear-gradient(160deg, var(--bg-top) 0%, var(--bg-mid) 52%, var(--bg-bottom) 100%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
